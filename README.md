@@ -11,6 +11,7 @@ Alke Wallet es una aplicación web que simula el funcionamiento básico de una b
 - Registro de nuevos contactos.
 - Historial de transacciones.
 - Diseño adaptable a diferentes tamaños de pantalla.
+- Validación de inicio de sesión.
 
 ## Tecnologías utilizadas
 
